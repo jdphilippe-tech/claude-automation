@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Monday, November 30, 2026</title>
+      <description><![CDATA[The legacy Kamino position remains in the watch zone at forty-five point nine percent L-T-V as markets open the week with Bitcoin at under sixty thousand dollars and extreme fear sentiment.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-30.mp3" length="716007" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 15:17:17 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Saturday, November 28, 2026</title>
       <description><![CDATA[Watch status on the legacy Kamino position at forty-five and a half percent L-T-V as markets closed a volatile week nearly flat, with Nvidia stealing the show on a dramatic mid-week crash and full recovery.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-28.mp3" length="4089355" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-16.mp3" length="823423" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-09-16</guid>
       <pubDate>Wed, 16 Sep 2026 14:18:13 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Tuesday, September 15, 2026</title>
-      <description><![CDATA[Status watch on net borrow cost running above one percent with Bitcoin at seventy-six thousand dollars and Google the day's standout mover down one point three percent.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-15.mp3" length="824259" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-09-15</guid>
-      <pubDate>Tue, 15 Sep 2026 14:18:02 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
