@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Tuesday, December 1, 2026</title>
+      <description><![CDATA[All clear across both Kamino positions with Legacy's loan-to-value easing back below the watch zone and Nvidia the day's standout on a three percent move higher.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-01.mp3" length="925404" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 15:17:57 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Monday, November 30, 2026</title>
       <description><![CDATA[The legacy Kamino position remains in the watch zone at forty-five point nine percent L-T-V as markets open the week with Bitcoin at under sixty thousand dollars and extreme fear sentiment.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-30.mp3" length="716007" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-17.mp3" length="624475" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-09-17</guid>
       <pubDate>Thu, 17 Sep 2026 14:19:20 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Wednesday, September 16, 2026</title>
-      <description><![CDATA[Active debt on the collateral engine with blended L-T-V at eighteen point eight percent, well under the forty percent cap, and Tesla the equity standout today up nearly two percent.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-16.mp3" length="823423" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-09-16</guid>
-      <pubDate>Wed, 16 Sep 2026 14:18:13 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
