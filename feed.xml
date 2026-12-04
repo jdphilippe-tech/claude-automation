@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Friday, December 4, 2026</title>
+      <description><![CDATA[DESCRIPTION: Legacy position enters the watch zone at forty-five point four percent L-T-V as Nvidia leads a broad tech selloff, pushing the Nasdaq one hundred down over two percent and the fear and greed index to extreme fear.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-04.mp3" length="761982" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 15:18:07 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Thursday, December 3, 2026</title>
       <description><![CDATA[All clear across both Kamino positions with the legacy book approaching the watch zone at forty-four point seven percent L-T-V, and Nvidia the standout equity mover down two point three percent as Bitcoin sits at fifty-two thousand nine hundred ten dollars in extreme fear.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-03.mp3" length="790821" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-21.mp3" length="596889" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-09-21</guid>
       <pubDate>Mon, 21 Sep 2026 14:17:52 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Saturday, September 19, 2026</title>
-      <description><![CDATA[Status watch on two fronts — S-P-Y-x is showing a slight premium to its underlying and net carry is running at five percent with eleven thousand three hundred dollars drawn, while collateral sits just above the deposited base and Nvidia was the week's standout with a solid gain on Friday.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-19.mp3" length="2659518" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-09-19</guid>
-      <pubDate>Sat, 19 Sep 2026 14:20:53 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
