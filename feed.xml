@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Saturday, December 5, 2026</title>
+      <description><![CDATA[The legacy position enters the watch zone above forty-five percent L-T-V as Bitcoin crashes nearly thirty percent on the week to forty-two thousand dollars, pushing crypto sentiment to extreme fear, while Nvidia leads an equity sell-off with a nearly eight percent single-day drop on SEC filing concerns.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-05.mp3" length="3879122" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:05 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Friday, December 4, 2026</title>
       <description><![CDATA[DESCRIPTION: Legacy position enters the watch zone at forty-five point four percent L-T-V as Nvidia leads a broad tech selloff, pushing the Nasdaq one hundred down over two percent and the fear and greed index to extreme fear.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-04.mp3" length="761982" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-22.mp3" length="671286" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-09-22</guid>
       <pubDate>Tue, 22 Sep 2026 14:18:34 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Monday, September 21, 2026</title>
-      <description><![CDATA[All clear on the collateral engine with Tesla up over three percent leading the basket and Bitcoin holding at eighty-five thousand dollars on a greed sentiment reading.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-21.mp3" length="596889" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-09-21</guid>
-      <pubDate>Mon, 21 Sep 2026 14:17:52 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
