@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Monday, December 7, 2026</title>
+      <description><![CDATA[Watch flag on the legacy position at forty-seven point two percent L-T-V as Tesla drops nearly twelve percent today in a broadly risk-off session with the fear and greed index at extreme fear.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-07.mp3" length="954243" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 15:18:48 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Saturday, December 5, 2026</title>
       <description><![CDATA[The legacy position enters the watch zone above forty-five percent L-T-V as Bitcoin crashes nearly thirty percent on the week to forty-two thousand dollars, pushing crypto sentiment to extreme fear, while Nvidia leads an equity sell-off with a nearly eight percent single-day drop on SEC filing concerns.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-05.mp3" length="3879122" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-23.mp3" length="611100" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-09-23</guid>
       <pubDate>Wed, 23 Sep 2026 14:18:10 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Tuesday, September 22, 2026</title>
-      <description><![CDATA[All clear across the collateral engine with Google the standout today on a one point seven percent move and V-I-X holding low at fourteen point nine.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-22.mp3" length="671286" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-09-22</guid>
-      <pubDate>Tue, 22 Sep 2026 14:18:34 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>

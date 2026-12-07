@@ -1,19 +1,11 @@
-Good morning. It's Saturday, December 5 — here's how the week landed.
+Good morning. It's Monday, December seventh.
 
-Watch — the legacy position is at forty-five and a half percent L-T-V, sitting inside the watch zone. Deep Roots remains well clear.
+Watch — the legacy position is at forty-seven point two percent L-T-V, in the watch zone. No action needed today, but it bears watching as collateral values are under pressure.
 
-Deep Roots is at fifteen point four percent L-T-V on about sixty-three thousand six hundred dollars of collateral, against the forty percent draw line. The legacy position is at forty-five point five percent on about thirty-three thousand five hundred dollars, against its fifty percent action line — the watch zone runs from forty-five to fifty. The higher of the two sits about twenty-three points below the sixty-eight and a half percent liquidation line, so there is real buffer before anything structural is threatened.
+Deep Roots is at sixteen point two percent L-T-V, and the legacy position is at forty-seven point two percent.
 
-The December draw was taken early on November twenty-eighth — four thousand dollars moved from Deep Roots ahead of the December fourth paycheck. No new draw is due until January. Four payments remain in the window: January through April.
+On the crypto side — Bitcoin is at forty-seven thousand two hundred forty-two dollars, sentiment is extreme fear at six.
 
-The borrow rate is running at seven point eight six percent and the basket's blended supply yield is negligible at roughly zero point zero five percent — so the real cost of debt is essentially the full borrow rate. The x-Stock tokens carry zero or near-zero lending yield by design; that is expected.
+On the equity side — S-P-Y is at seven hundred twenty-two dollars, down about zero point seven percent. The Nasdaq one hundred is down about one point three percent. V-I-X is at twenty-two point eight — elevated.
 
-Combined collateral across both positions came into this week at roughly ninety-seven thousand dollars, up about nine percent from eighty-nine thousand the prior Saturday as equities recovered through late November. Friday's broad sell-off — S-P-Y down one and a half percent, Q-Q-Q down two point six, Nvidia down nearly eight — will have trimmed that figure; Monday's rate check will show where things landed.
-
-c-b Bitcoin is at approximately one thousand one hundred ninety dollars in the basket, representing about one point two percent of combined collateral against its five percent target — well under, and expected until the April deposit fills it. The six stock names are all within their rebalance bands. Nvidia-x is the name to watch at the next deposit — Friday's sell-off has pushed its weight toward the lower edge of its band, and new money goes there first if it breaks through.
-
-A clean peg check for this week's close is not available — the most recent token prices on record are from November twenty-ninth, which predates Friday's moves. What is clear is that both Deep Roots and Legacy show the same per-token price for each name, confirming the tokens are tracking their underlyings in lockstep. No structural de-peg is evident, but the week's volatility warrants a fresh look when Monday's rate check lands.
-
-Bitcoin finished the week at forty-two thousand four hundred thirteen dollars, down roughly twenty-nine percent from around fifty-nine thousand eight hundred at the start of the period — a sharp crash that sent the crypto fear and greed index to nine, deep in extreme fear territory, and pulled c-b Bitcoin collateral down with it. On equities, S-P-Y closed Friday at seven hundred twenty-eight dollars and eight cents, Q-Q-Q at six hundred fifty-four dollars and forty-one cents, down two point six percent on the day, and V-I-X at twenty-one point six seven — elevated, and up seventeen percent on Friday alone as the semiconductor sell-off rattled the broader market.
-
-The week's standout was Nvidia — down seven point eight one percent on Friday to one hundred thirty-eight dollars and eighty-one cents, its largest single-session drop in some time, triggered by concerns over a potential S-E-C regulatory filing delay that sparked a broad semiconductor sell-off. The move hit the basket's Nvidia-x collateral directly and pushed that name toward the lower edge of its rebalance band. With Bitcoin also taking a severe hit, this was a week of two separate shocks landing at once. The April deposit will be an important reset point. Have a good weekend.
+Tesla is the standout today — down nearly twelve percent to three hundred sixty-two dollars, its sharpest single-day drop in months. Nvidia is also off six percent, though Google and Apple are holding green. Have a good one.
