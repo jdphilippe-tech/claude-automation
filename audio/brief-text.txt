@@ -1,11 +1,21 @@
-Good morning. It's Friday, December eleventh.
+Good morning. It's Saturday, December twelfth — here's how the week landed.
 
-Watch — the legacy position is at forty-eight point nine eight percent, approaching the fifty percent action line.
+Watch — the legacy position is at forty-five point seven percent, in the watch zone.
 
-Deep Roots is at sixteen point seven nine percent L-T-V, and the legacy position is at forty-eight point nine eight percent.
+Deep Roots is at fifteen point seven percent L-T-V on sixty-two thousand five hundred sixty-four dollars of collateral, against the forty percent draw line. The legacy position is at forty-five point seven percent on thirty-three thousand four hundred fifty-five dollars of collateral, against its fifty percent action line — forty-five to fifty is the watch zone. The higher of the two is the legacy position, sitting about twenty-three percentage points below the sixty-eight and a half percent liquidation line.
 
-On the crypto side — Bitcoin is at forty-five thousand nine hundred thirty-eight dollars, sentiment is extreme fear at five.
+No December draw has been recorded as of Friday's data — the outstanding debt on Deep Roots stands at nine thousand eight hundred fourteen dollars, representing draws taken through November. The four thousand dollar December draw is still pending, with the next deposit at end of April — about four and a half months away. Legacy takes no new draws.
 
-On the equity side — S-P-Y is at seven hundred three dollars and fifty cents, the Nasdaq one hundred is down about three percent, and V-I-X is at twenty-six point three three — elevated and spiking, up twenty-seven percent on the day.
+The borrow rate is six point two seven percent, with blended supply yield covering only about zero point zero five percent — real cost of debt is running at approximately six point two percent. The xStocks carry almost no supply yield, so the basket earns very little on the supply side.
 
-Tesla is the standout today — holding fractionally positive at three hundred ninety-nine dollars and twenty-one cents while the broader market drops nearly three percent. Relative strength on a very rough tape. Have a good one.
+Combined collateral across both positions is ninety-six thousand twenty dollars, down about one point four percent on the week — Tesla-x and Nvidia-x were the primary drag.
+
+C-b Bitcoin is one thousand two hundred ninety-one dollars of collateral, one point three percent of the basket against its five percent target — expected until the April deposit fills it. The six stock names are all within their rebalance bands, though Tesla-x at eighteen point seven percent and Nvidia-x at eleven point three percent are both sitting right at their band edges.
+
+S-P-Y-x is showing about fifty-one basis points of premium versus Friday's S-P-Y close — right at the flag threshold, likely a weekend pricing artifact, but worth a glance next week to confirm it closes back in.  All other stock tokens tracked their underlying shares tightly, and c-b Bitcoin tracked Bitcoin — no structural de-peg pressure.
+
+Bitcoin is at forty-eight thousand ninety-seven dollars, up roughly thirteen percent on the week — it moves your c-b Bitcoin collateral. Sentiment is extreme fear at seven. On equities, S-P-Y closed at seven hundred five dollars, the Nasdaq one hundred closed at six hundred forty dollars — down about two point one percent on the week — and V-I-X is at twenty-three point two five — elevated, in the twenty to thirty range.
+
+The week's standout was Tesla — down fifteen point one percent on the week, closing at three hundred forty-nine dollars from an opening near four hundred eleven. The drop pushed Tesla-x to the upper edge of its rebalance band and is the main reason combined collateral fell on the week despite Bitcoin's recovery. No earnings on deck, so the move is macro and sentiment-driven — worth watching into next week given the legacy position is already in the watch zone.
+
+Have a good weekend.

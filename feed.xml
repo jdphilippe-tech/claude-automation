@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Saturday, December 12, 2026</title>
+      <description><![CDATA[The legacy Kamino position is in its watch zone at forty-five point seven percent L-T-V as Tesla fell fifteen percent on the week and Bitcoin sentiment hit extreme fear at seven.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-12.mp3" length="3316549" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 15:19:57 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Friday, December 11, 2026</title>
       <description><![CDATA[Legacy position in the watch zone at forty-nine percent L-T-V as markets sell off sharply with S-P-Y down nearly three percent and V-I-X spiking to elevated territory.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-11.mp3" length="864382" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-29.mp3" length="639521" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-09-29</guid>
       <pubDate>Tue, 29 Sep 2026 14:17:37 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Monday, September 28, 2026</title>
-      <description><![CDATA[All clear across the collateral engine with Nvidia up nearly three percent on a down tape, leading the basket while S-P-Y slips half a percent and V-I-X ticks into normal range.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-28.mp3" length="773686" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-09-28</guid>
-      <pubDate>Mon, 28 Sep 2026 14:17:50 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
