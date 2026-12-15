@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Tuesday, December 15, 2026</title>
+      <description><![CDATA[Legacy position sitting at forty-seven percent loan-to-value in the watch zone while Tesla bucks the selloff up nearly three percent on a risk-off day with Bitcoin at forty-four thousand and sentiment at extreme fear.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-15.mp3" length="1010250" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 15:17:17 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Monday, December 14, 2026</title>
       <description><![CDATA[Watch flag on the legacy Kamino position at forty-seven point nine percent L-T-V, with Tesla the standout today up over four percent while Bitcoin sits in extreme fear territory at forty-six thousand dollars.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-14.mp3" length="836797" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-10-01.mp3" length="672122" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-10-01</guid>
       <pubDate>Thu, 01 Oct 2026 14:17:48 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Wednesday, September 30, 2026</title>
-      <description><![CDATA[Collateral engine is all clear on loan-to-value at twenty-four point six percent with Google the clear standout on the equity side up over three percent today.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-09-30.mp3" length="849755" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-09-30</guid>
-      <pubDate>Wed, 30 Sep 2026 14:18:35 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
