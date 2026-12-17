@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Thursday, December 17, 2026</title>
+      <description><![CDATA[Legacy position sitting in the watch zone at forty-five point seven percent L-T-V with Nvidia surging over eight percent today on strong volume as markets rally broadly.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-17.mp3" length="818407" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 15:17:26 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Wednesday, December 16, 2026</title>
       <description><![CDATA[Daily portfolio and market intelligence brief.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-16.mp3" length="933763" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-10-03.mp3" length="2487319" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-10-03</guid>
       <pubDate>Sat, 03 Oct 2026 14:20:07 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Friday, October 2, 2026</title>
-      <description><![CDATA[All clear across the collateral engine with Tesla surging over five percent today and Bitcoin holding above eighty-six thousand dollars.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-10-02.mp3" length="739831" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-10-02</guid>
-      <pubDate>Fri, 02 Oct 2026 14:17:09 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
