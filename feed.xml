@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Monday, December 21, 2026</title>
+      <description><![CDATA[The legacy Kamino position is in the watch zone at forty-eight point seven five percent L-T-V, with Google the standout up over four percent while Bitcoin sits at forty-five thousand dollars amid extreme fear sentiment.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-21.mp3" length="856859" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 15:18:04 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Saturday, December 19, 2026</title>
       <description><![CDATA[Watch flag on two fronts — the legacy position sits at forty-five point seven nine percent L-T-V in the watch zone, and S-P-Y-x is showing a sixty-two basis point premium to its underlying, while both positions grew about six percent on the week as markets staged a strong recovery rally.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-19.mp3" length="2921159" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-17.mp3" length="830110" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-17</guid>
       <pubDate>Tue, 17 Nov 2026 15:17:36 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Monday, November 16, 2026</title>
-      <description><![CDATA[Legacy position holding just below the watch zone at forty-four point seven five percent as markets sell off with the Nasdaq one hundred down over two percent and Bitcoin in extreme fear territory.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-16.mp3" length="762818" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 15:17:09 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
