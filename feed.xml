@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Tuesday, December 22, 2026</title>
+      <description><![CDATA[The legacy Kamino position remains in the watch zone at forty-seven point six five percent L-T-V while Nvidia leads the day's equity moves, falling over four percent to one hundred thirty-five dollars.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-22.mp3" length="706394" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 15:18:04 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Monday, December 21, 2026</title>
       <description><![CDATA[The legacy Kamino position is in the watch zone at forty-eight point seven five percent L-T-V, with Google the standout up over four percent while Bitcoin sits at forty-five thousand dollars amid extreme fear sentiment.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-21.mp3" length="856859" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-18.mp3" length="840558" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 15:17:26 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Tuesday, November 17, 2026</title>
-      <description><![CDATA[Status watch on carry cost with both Kamino positions well under their lines, while Nvidia holds the spotlight ahead of earnings tonight.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-17.mp3" length="830110" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 15:17:36 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
