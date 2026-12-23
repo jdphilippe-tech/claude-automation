@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Wednesday, December 23, 2026</title>
+      <description><![CDATA[All clear across both Kamino positions with Deep Roots well under its draw line and Tesla the day's standout on a one point four percent decline amid extreme fear sentiment in crypto.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-23.mp3" length="728545" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 15:17:14 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Tuesday, December 22, 2026</title>
       <description><![CDATA[The legacy Kamino position remains in the watch zone at forty-seven point six five percent L-T-V while Nvidia leads the day's equity moves, falling over four percent to one hundred thirty-five dollars.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-22.mp3" length="706394" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-19.mp3" length="793747" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 15:18:07 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Wednesday, November 18, 2026</title>
-      <description><![CDATA[The legacy Kamino position has drifted into the watch zone at forty-five point two percent L-T-V as equity collateral softens, while Bitcoin falls to sixty-three thousand dollars amid extreme fear sentiment.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-18.mp3" length="840558" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 15:17:26 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
