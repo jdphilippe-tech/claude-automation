@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Saturday, December 26, 2026</title>
+      <description><![CDATA[Legacy position sits in the watch zone at forty-five point four percent L-T-V as equities push three percent higher on the week, Apple leads the basket with a five percent gain, and Bitcoin sentiment hits extreme fear at fifteen while the V-I-X collapses to below fifteen.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-26.mp3" length="3560219" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 15:23:28 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Friday, December 25, 2026</title>
       <description><![CDATA[DESCRIPTION: The legacy Kamino position remains in the watch zone at forty-five point eight percent L-T-V while Bitcoin sits at forty-nine thousand two hundred dollars with sentiment in extreme fear.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-25.mp3" length="940869" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-23.mp3" length="1157372" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 15:17:36 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Saturday, November 21, 2026</title>
-      <description><![CDATA[Legacy Kamino position in the watch zone at forty-nine point four five percent L-T-V as equities sold off sharply, with Nvidia the week's standout on a heavy decline amid the broader market rout.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-21.mp3" length="3999912" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 15:19:01 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>

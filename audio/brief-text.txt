@@ -1,11 +1,19 @@
-Good morning. It's Friday, December twenty-fifth.
+Good morning. It's Saturday, December 26th — here's how the week landed.
 
-Watch — the legacy position is at forty-five point eight percent L-T-V, in the watch zone.
+Watch — the legacy position is at forty-five point four percent L-T-V, in the watch zone. No action needed yet, but it bears watching as equities keep climbing.
 
-Deep Roots is at twenty-two point one percent L-T-V, and the legacy position is at forty-five point eight percent.
+Deep Roots is at twenty-one point nine percent L-T-V on sixty-three thousand two hundred seventy dollars of collateral, against the forty percent draw line — plenty of headroom. The legacy position is at forty-five point four percent on thirty-three thousand seven hundred eighty-seven dollars of collateral, against its fifty percent action line, with forty-five to fifty being the watch zone. The higher of the two sits at forty-five point four percent — to reach the sixty-eight and a half percent liquidation line from here, legacy collateral would need to fall by roughly thirty-three percent, so there is no near-term threat.
 
-On the crypto side — Bitcoin is at forty-nine thousand two hundred dollars, sentiment is extreme fear at fifteen.
+December's draw has been taken, bringing Deep Roots debt to about thirteen thousand eight hundred fifty-six dollars. Four draws remain before the April deposit — January through April at four thousand dollars each.
 
-On the equity side — S-P-Y closed at seven hundred forty dollars and twenty-three cents on Christmas Eve, Q-Q-Q data is unavailable today, and V-I-X is at fourteen point eight two — low and calm.
+Borrow rate is six point one five percent. Supply yield across the basket is essentially zero — the xStocks tokens pay almost nothing in lending interest, so the real cost of debt is six point one five percent. Legacy carries the larger share at fifteen thousand three hundred forty-five dollars, Deep Roots at thirteen thousand eight hundred fifty-six dollars.
 
-Nvidia is the standout today — up about seven tenths of a percent to one hundred forty-one dollars and eighty-three cents on the Christmas Eve session. Bitcoin dropping this far into extreme fear is worth keeping an eye on given its effect on c-b Bitcoin collateral. Have a good one.
+Combined collateral across both positions is ninety-seven thousand fifty-six dollars, up about three percent on the week — the equity rally lifted all names, with Apple and Tesla leading.
+
+c-b Bitcoin is one thousand three hundred eighty-six dollars, one point four percent of the basket against its five percent target — expected until the April deposit fills it. The six stock names are all within their rebalance bands. N-V-D-A-x is worth noting — at eleven point three percent against a fifteen percent target, it is sitting right at the bottom edge of its eleven point two five percent floor. New money goes there first at the April deposit.
+
+Five of the six stock tokens tracked their underlying shares tightly this week, and c-b Bitcoin tracked Bitcoin closely. Two mild flags: S-P-Y-x in the Deep Roots position is showing a sixty-eight basis point premium versus S-P-Y, and Nvidia-x in the legacy position is showing a fifty-six basis point discount versus Nvidia. Both are just over the half-percent threshold on a Saturday with stale oracle prices — likely to close when markets reopen Thursday.
+
+Bitcoin is at forty-nine thousand three hundred forty-two dollars, sentiment at extreme fear — fifteen on the index. That is a striking divergence from equities this week. As of Friday's close, S-P-Y was at seven hundred forty dollars and twenty-three cents, up two point nine percent on the week. The Nasdaq one hundred closed at six hundred eighty dollars and eighty-four cents, up two point zero percent on the week. V-I-X collapsed from around twenty-five to fourteen point eight — moving from elevated all the way down to low in a single week.
+
+The week's standout was Apple — up about five point two percent to three hundred forty-five dollars and sixty-seven cents, the strongest move among the basket names. Tesla and Google were close behind at around four point seven percent each, so the whole basket had a strong week. Have a good weekend.
