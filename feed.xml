@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Monday, December 28, 2026</title>
+      <description><![CDATA[Legacy position in the watch zone at forty-six percent L-T-V as equities sell off to close the year, with Tesla leading the basket names lower at nearly three percent down.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-28.mp3" length="820496" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 15:20:26 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Saturday, December 26, 2026</title>
       <description><![CDATA[Legacy position sits in the watch zone at forty-five point four percent L-T-V as equities push three percent higher on the week, Apple leads the basket with a five percent gain, and Bitcoin sentiment hits extreme fear at fifteen while the V-I-X collapses to below fifteen.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-26.mp3" length="3560219" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-24.mp3" length="810883" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 18:49:30 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Monday, November 23, 2026</title>
-      <description><![CDATA[Status watch on the legacy position at forty-five percent loan-to-value as Nvidia surges thirty-three percent and markets stage a broad relief rally with the V-I-X falling sharply.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-23.mp3" length="1157372" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 15:17:36 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
