@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Tuesday, December 29, 2026</title>
+      <description><![CDATA[Legacy position in the watch zone at forty-five point six six percent L-T-V, with Bitcoin at forty-eight thousand one hundred seventy-one dollars under extreme fear sentiment as the year closes out.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-29.mp3" length="872741" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:56 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Monday, December 28, 2026</title>
       <description><![CDATA[Legacy position in the watch zone at forty-six percent L-T-V as equities sell off to close the year, with Tesla leading the basket names lower at nearly three percent down.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-28.mp3" length="820496" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-25.mp3" length="1043687" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 15:17:56 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Tuesday, November 24, 2026</title>
-      <description><![CDATA[The legacy Kamino position is in the watch zone at forty-five point nine percent L-T-V, while Nvidia leads equity headlines lower with a six-plus percent drop as the AI rally cools and Bitcoin sentiment sits at extreme fear.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-24.mp3" length="810883" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 18:49:30 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
