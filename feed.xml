@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Wednesday, December 30, 2026</title>
+      <description><![CDATA[The legacy Kamino position is in the watch zone at forty-five point nine two percent L-T-V as Bitcoin hits extreme fear at forty-eight thousand nine hundred twenty-four dollars, with Nvidia the equity standout on a down day.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-30.mp3" length="768670" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 15:18:24 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Tuesday, December 29, 2026</title>
       <description><![CDATA[Legacy position in the watch zone at forty-five point six six percent L-T-V, with Bitcoin at forty-eight thousand one hundred seventy-one dollars under extreme fear sentiment as the year closes out.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-29.mp3" length="872741" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-26.mp3" length="878593" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 15:18:01 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Wednesday, November 25, 2026</title>
-      <description><![CDATA[A sharp broad market selloff hits the engine on Wednesday with Nvidia down over seven percent, V-I-X spiking to thirty-two, and the legacy Kamino position sitting just below the watch zone at forty-four point nine percent L-T-V.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-25.mp3" length="1043687" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 15:17:56 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
