@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Thursday, December 31, 2026</title>
+      <description><![CDATA[Legacy position sitting in the watch zone at forty-six point five percent L-T-V on the last trading day of twenty twenty-six, with Bitcoin at fifty thousand dollars and sentiment at Extreme Fear.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-31.mp3" length="988516" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 15:19:08 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Wednesday, December 30, 2026</title>
       <description><![CDATA[The legacy Kamino position is in the watch zone at forty-five point nine two percent L-T-V as Bitcoin hits extreme fear at forty-eight thousand nine hundred twenty-four dollars, with Nvidia the equity standout on a down day.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-30.mp3" length="768670" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-27.mp3" length="807958" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 15:17:16 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Thursday, November 26, 2026</title>
-      <description><![CDATA[The legacy position sits in the watch zone at forty-six point eight percent L-T-V as markets sell off across the board with Nvidia down nearly four percent and Bitcoin down five percent on the week.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-26.mp3" length="878593" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 15:18:01 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
