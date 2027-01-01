@@ -15,6 +15,15 @@
     </itunes:owner>
     <link>https://github.com/jdphilippe-tech/claude-automation</link>
     <item>
+      <title>Morning Brief - Friday, January 1, 2027</title>
+      <description><![CDATA[Legacy position in the watch zone at forty-six point six percent L-T-V as Bitcoin hits forty-nine thousand dollars amid extreme fear sentiment on New Year's Day.]]></description>
+      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2027-01-01.mp3" length="891132" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-brief-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 15:18:28 GMT</pubDate>
+      <itunes:duration>90</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
+    </item>
+    <item>
       <title>Morning Brief - Thursday, December 31, 2026</title>
       <description><![CDATA[Legacy position sitting in the watch zone at forty-six point five percent L-T-V on the last trading day of twenty twenty-six, with Bitcoin at fifty thousand dollars and sentiment at Extreme Fear.]]></description>
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-12-31.mp3" length="988516" type="audio/mpeg"/>
@@ -272,15 +281,6 @@
       <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-28.mp3" length="4089355" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-brief-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 15:22:51 GMT</pubDate>
-      <itunes:duration>90</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
-    </item>
-    <item>
-      <title>Morning Brief - Friday, November 27, 2026</title>
-      <description><![CDATA[The legacy position is in the watch zone at forty-nine point four five percent L-T-V while Bitcoin sits at fifty-nine thousand dollars with sentiment in extreme fear and Tesla the day's standout up over three percent.]]></description>
-      <enclosure url="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/audio/brief-2026-11-27.mp3" length="807958" type="audio/mpeg"/>
-      <guid isPermaLink="false">morning-brief-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 15:17:16 GMT</pubDate>
       <itunes:duration>90</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/jdphilippe-tech/claude-automation/main/artwork.jpg"/>
     </item>
